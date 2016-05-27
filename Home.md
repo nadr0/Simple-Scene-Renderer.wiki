@@ -11,6 +11,7 @@ SPP|Image Size|Render Time|# Primitives
 128|512x512|874 sec | 5805
 
 #### Area Lights
+![Ambient Occlusion - Cow](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/arealight_rectangle.png)
 
 SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
