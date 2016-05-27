@@ -10,4 +10,10 @@ SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
 128|512x512|874 sec | 5805
 
+#### Area Lights
+
+SPP|Image Size|Render Time|# Primitives
+--- | --- | --- | ---
+64|512x512|46 sec | 8
+
 ***
