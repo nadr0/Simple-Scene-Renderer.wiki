@@ -17,6 +17,8 @@ SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
 64|512x512|46 sec | 8
 
+![Ambient Occlusion - Cow](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/arealight_disk.png)
+
 SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
 64|512x512|50 sec | 8
