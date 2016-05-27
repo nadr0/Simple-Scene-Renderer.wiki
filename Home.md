@@ -4,4 +4,10 @@ I will be updating this section with different rendered images that show off the
 
 
 #### Ambient Occlusion
-image goes here,
+![Ambient Occlusion - Cow](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/ambient_1.png)
+
+SPP|Image Size|Render Time|# Primitives
+--- | --- | --- | ---
+128|512x512|874 sec | 5805
+
+***
