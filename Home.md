@@ -17,4 +17,8 @@ SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
 64|512x512|46 sec | 8
 
+SPP|Image Size|Render Time|# Primitives
+--- | --- | --- | ---
+64|512x512|50 sec | 8
+
 ***
