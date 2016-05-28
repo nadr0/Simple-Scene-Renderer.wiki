@@ -10,6 +10,13 @@ Recursive (40B)|Flattened (40B)| Flattened (32B)
 
 Overall I got ~2.3 speed up from when I started. 
 
+A great resource for spatial data structures and ways to optimize them [ [PBRT Chapter 4] ](http://www.pbrt.org/chapters/pbrt-2ed-chap4.pdf)
+
+### Future Work
+I plan to implement the Surface Area Heuristic splitting method for the BVH to see if I get any speed ups depending on the scene geometry. Also PBRT implemented a fancy intersection test when doing the BVH tree traversal that I may get around to implementing which gave them a speed up of 15%. 
+
+***
+
 ![Recursive Method](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/180_recursive.png)
 
 SPP|Image Size|Render Time|# Primitives
