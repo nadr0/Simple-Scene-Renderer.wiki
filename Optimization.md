@@ -4,11 +4,13 @@ I implemented a BVH with AABB which does a top down recursive build that uses th
 
 
 ![Recursive Method](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/180_recursive.png)
+
 SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
 1|512x512|180 sec | 100,001
 
 ![Iterative Method](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/96_iterative.png)
+
 SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
 1|512x512|96 sec | 100,001
