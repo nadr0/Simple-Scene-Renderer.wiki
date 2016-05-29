@@ -20,11 +20,11 @@ SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
 16|512x512| 46 mins | 100,001
 
-![Ambient Occlusion - Buddha](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/images/ambient_16_30.png)
+![Ambient Occlusion - Buddha](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/images/ambient_128_4.5h.png)
 
 SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
-16|512x512| 30 mins | 100,001
+128|512x512| 4.5 hours| 100,001
 
 
 #### Area Lights
