@@ -14,14 +14,27 @@ SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
 256|512x512| 73 sec | 26
 
+![Ambient Occlusion - Dragon](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/images/ambient_16_46mins.png)
+
+SPP|Image Size|Render Time|# Primitives
+--- | --- | --- | ---
+16|512x512| 46 mins | 100,001
+
+![Ambient Occlusion - Buddha](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/images/ambient_16_30.png)
+
+SPP|Image Size|Render Time|# Primitives
+--- | --- | --- | ---
+16|512x512| 30 mins | 100,001
+
+
 #### Area Lights
-![Ambient Occlusion - Cow](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/images/arealight_rectangle.png)
+![Area Light Rectangle](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/images/arealight_rectangle.png)
 
 SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
 64|512x512|46 sec | 8
 
-![Ambient Occlusion - Cow](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/images/arealight_disk.png)
+![Area Light Disk](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/images/arealight_disk.png)
 
 SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
