@@ -12,8 +12,8 @@ Overall I got ~2.3 speed up from when I started.
 
 A great resource for spatial data structures and ways to optimize them [ [PBRT Chapter 4] ](http://www.pbrt.org/chapters/pbrt-2ed-chap4.pdf)
 
-### Future Work
-I plan to implement the Surface Area Heuristic splitting method for the BVH to see if I get any speed ups depending on the scene geometry. Also PBRT implemented a fancy intersection test when doing the BVH tree traversal that I may get around to implementing which gave them a speed up of 15%. 
+##### Ray-Box Intersection 
+In chapter 4 of PBRT it outlines a different method for testing ray-box intersections to get a speed up. I implemented this intersection test and it resulted in a slower run time. I tried a few different ways to change up my classes to account for the new intersection test only to still get slower run times. Here is the original paper [ [Williams et al (2005)] ](http://people.csail.mit.edu/amy/papers/box-jgt.pdf).
 
 ***
 
