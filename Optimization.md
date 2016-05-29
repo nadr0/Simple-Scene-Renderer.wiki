@@ -17,19 +17,19 @@ I plan to implement the Surface Area Heuristic splitting method for the BVH to s
 
 ***
 
-![Recursive Method](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/180_recursive.png)
+![Recursive Method](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/images/180_recursive.png)
 
 SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
 1|512x512|180 sec | 100,001
 
-![Iterative Method](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/96_iterative.png)
+![Iterative Method](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/images/96_iterative.png)
 
 SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
 1|512x512|96 sec | 100,001
 
-![Smaller Size](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/78%2C%2032byte.png)
+![Smaller Size](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/images/78%2C%2032byte.png)
 
 SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
