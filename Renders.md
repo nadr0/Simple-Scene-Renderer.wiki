@@ -48,7 +48,7 @@ SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
 512|512x512|240 sec | 26
 
-microfacet BRDF (Cook Torrance)
+microfacet BRDF (Cook Torrance) with varying roughness values 
 
 ***
 
