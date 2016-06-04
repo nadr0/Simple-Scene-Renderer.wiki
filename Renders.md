@@ -40,4 +40,15 @@ SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
 64|512x512|50 sec | 8
 
+#### Area Lights & Ambient Occlusion
+
+![microfacet brdf](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/images/512%2C%20240s%2C%20ambient%2C%20micro%2C%20area.png)
+
+SPP|Image Size|Render Time|# Primitives
+--- | --- | --- | ---
+512|512x512|240 sec | 26
+
+microfacet BRDF (Cook Torrance)
+
 ***
+
