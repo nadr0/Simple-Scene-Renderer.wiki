@@ -26,6 +26,7 @@ SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
 128|512x512| 4.5 hours| 100,001
 
+***
 
 #### Area Lights
 ![Area Light Rectangle](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/images/arealight_rectangle.png)
@@ -39,6 +40,8 @@ SPP|Image Size|Render Time|# Primitives
 SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
 64|512x512|50 sec | 8
+
+***
 
 #### Area Lights & Ambient Occlusion
 
