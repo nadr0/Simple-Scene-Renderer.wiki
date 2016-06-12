@@ -64,8 +64,6 @@ SPP|Image Size|Render Time|# Primitives
 
 Depth of field camera 
 
-***
-
 ![depth of field ](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/images/296s%2C401%2C256spp.png)
 
 SPP|Image Size|Render Time|# Primitives
