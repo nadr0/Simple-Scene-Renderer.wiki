@@ -55,6 +55,8 @@ microfacet BRDF (Cook Torrance) with varying roughness values
 
 ***
 
+#### Depth of Field
+
 ![depth of field](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/images/144s%2C256%2C512x512.png)
 
 
@@ -62,12 +64,8 @@ SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
 256|512x512|144 sec | 26
 
-Depth of field camera 
-
 ![depth of field ](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/images/296s%2C401%2C256spp.png)
 
 SPP|Image Size|Render Time|# Primitives
 --- | --- | --- | ---
 256|512x512|296 sec | 401
-
-Depth of field camera 
