@@ -1,5 +1,10 @@
 I will be updating this section with different rendered images that show off the features of the ray tracer. 
 
+**Types of Images:** 
+* [Ambient Occlusion](#ambient-occlusion)
+* [Area Lights](#area-lights)
+* [Area Lights & Ambient Occlusion](#area-lights--ambient-occlusion)
+* [Depth of Field](#depth-of-field)
 
 #### Ambient Occlusion
 ![Ambient Occlusion - Cow](https://github.com/nadr0/Simple-Scene-Renderer/blob/master/SSR/images/ambient_1.png)
